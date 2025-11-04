@@ -1,0 +1,94 @@
+[
+ {
+  "booking_date": "2025-11-04",
+  "customer": "Sudhanshu Badole",
+  "customer_name": "Sudhanshu Badole",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 512.0,
+  "make": "Mini Copper",
+  "modified": "2025-11-04 14:04:51.998843",
+  "name": "Hatchback-2025-0001",
+  "phone_number": "8149874339",
+  "price_per_km": 5.0,
+  "return_date": "2025-11-06",
+  "services": [
+   {
+    "amount": 500.0,
+    "parent": "Hatchback-2025-0001",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Wi-Fi Access"
+   }
+  ],
+  "total_amount": 3060.0,
+  "type": "Hatchback",
+  "vehicle": "Hatchback"
+ },
+ {
+  "booking_date": "2025-11-12",
+  "customer": "Sanket Alane",
+  "customer_name": "Sanket Alane",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 400.0,
+  "make": "Honda",
+  "modified": "2025-11-04 14:17:23.840647",
+  "name": "Sedan-2025-0002",
+  "phone_number": "94339872",
+  "price_per_km": 10.0,
+  "return_date": "2025-11-14",
+  "services": [
+   {
+    "amount": 500.0,
+    "parent": "Sedan-2025-0002",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Wi-Fi Access"
+   },
+   {
+    "amount": 1500.0,
+    "parent": "Sedan-2025-0002",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   }
+  ],
+  "total_amount": 6000.0,
+  "type": "sedan",
+  "vehicle": "Sedan"
+ },
+ {
+  "booking_date": "2025-11-26",
+  "customer": "Sudhanshu Badole",
+  "customer_name": "Sudhanshu Badole",
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 7000.0,
+  "make": "Toyato",
+  "modified": "2025-11-04 14:17:50.470487",
+  "name": "Test 1-2025-0003",
+  "phone_number": "8149874339",
+  "price_per_km": 12.0,
+  "return_date": "2025-11-30",
+  "services": [
+   {
+    "amount": 1500.0,
+    "parent": "Test 1-2025-0003",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   },
+   {
+    "amount": 1000.0,
+    "parent": "Test 1-2025-0003",
+    "parentfield": "services",
+    "parenttype": "Ride Booking",
+    "service": "Travel Insurance"
+   }
+  ],
+  "total_amount": 86500.0,
+  "type": "SUV",
+  "vehicle": "Test 1"
+ }
+]

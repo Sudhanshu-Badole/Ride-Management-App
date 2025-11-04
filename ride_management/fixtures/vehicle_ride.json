@@ -1,0 +1,32 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/private/files/Screenshot from 2025-11-04 13-53-16.png",
+  "make": "Toyato",
+  "modified": "2025-11-04 13:53:26.756349",
+  "name": "Test 1",
+  "price_per_km": 12.0,
+  "type": "SUV"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/private/files/Screenshot from 2025-11-04 13-53-59.png",
+  "make": "Honda",
+  "modified": "2025-11-04 13:54:07.367399",
+  "name": "Sedan",
+  "price_per_km": 10.0,
+  "type": "sedan"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/private/files/Screenshot from 2025-11-04 13-54-39.png",
+  "make": "Mini Copper",
+  "modified": "2025-11-04 13:54:47.075730",
+  "name": "Hatchback",
+  "price_per_km": 5.0,
+  "type": "Hatchback"
+ }
+]
